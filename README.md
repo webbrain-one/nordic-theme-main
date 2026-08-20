@@ -1,3 +1,5 @@
+
+
 <!-- PROJECT SHIELDS -->
 <div align="center">
 
@@ -117,7 +119,7 @@ frontend:
 ### Enable theme
 
 1. Open your Home Assistant **Profile**
-2. Under **Themes**, select the new Nordic theme
+2. Under **Themes**, select `nordic` or `nordic-blue`, then select the associated light or dark mode from Home Assistant
 
 ### Color Options
 
